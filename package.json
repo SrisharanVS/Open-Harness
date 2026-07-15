@@ -1,0 +1,28 @@
+{
+  "name": "nano-agent",
+  "version": "1.0.0",
+  "description": "A minimal, educational TypeScript coding agent inspired by PI.",
+  "type": "module",
+  "main": "dist/cli/index.js",
+  "bin": {
+    "nano-agent": "./dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "test": "vitest run",
+    "start": "node dist/cli/index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^0.11.0",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "openai": "^4.52.7",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.9",
+    "typescript": "^5.5.2",
+    "vitest": "^1.6.0"
+  }
+}
